@@ -1,0 +1,6 @@
+{
+  "name": "LaneMetrics — Bowling Biomechanics Analyzer",
+  "description": "In-browser MediaPipe PoseLandmarker bowling video analyzer tracking wrist speed, elbow angle, and ball release timing with Gemini 2.5 Flash coaching insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
